@@ -1,7 +1,7 @@
 {
-    "release": "aa",
-    "protocol": 21,
-    "dataHash": "5ddff2b4c5ff",
+    "release": "ah",
+    "protocol": 25,
+    "dataHash": "af4051ac60a9",
     "download": "",
-    "notes": "Friends build, Nov 19: Home > FRIENDS, invites with a JOIN button, recent opponents."
+    "notes": "Test build, Dec 29: 85 new characters, Minwu and Amarant fixes, Lion War Chapter 4, new look for spells, menus and the turn timer."
 }
